@@ -2,7 +2,7 @@
 # Files starting with an underscore are ignored. Copy this file, rename it
 # (e.g. pacing-a-campaign.md) and edit it to publish a new note.
 title: "Why Moon Beach?e"
-date: 2026-11-19
+date: 2026-11-30
 #summary: "One or two sentences shown in the list of notes."
 kind: journal   # reflection (in-depth writing) or journal (a quick note; summary optional)
 featured: true   # optional: lead the blog with this reflection instead of the newest
