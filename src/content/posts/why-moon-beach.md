@@ -6,7 +6,7 @@ date: 2026-11-19
 #summary: "One or two sentences shown in the list of notes."
 kind: journal   # reflection (in-depth writing) or journal (a quick note; summary optional)
 featured: true   # optional: lead the blog with this reflection instead of the newest
-tags: [general]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
+tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
 # link: https://...      # optional: a link the note is about
 # linkLabel: "Visit the site"
 draft: false     # change to false (or delete this line) to publish
