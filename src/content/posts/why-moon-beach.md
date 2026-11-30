@@ -1,7 +1,7 @@
 ---
 # Files starting with an underscore are ignored. Copy this file, rename it
 # (e.g. pacing-a-campaign.md) and edit it to publish a new note.
-title: "Why Moon Beach?e"
+title: "Why Moon Beach?"
 date: 2026-11-30
 #summary: "One or two sentences shown in the list of notes."
 kind: journal   # reflection (in-depth writing) or journal (a quick note; summary optional)
@@ -12,9 +12,11 @@ tags: [tabletop]   # video-games and/or tabletop put the post on those pages too
 draft: false     # change to false (or delete this line) to publish
 ---
 
-Moon Beach is the name of a fictional US city, dominated by the funeral industry and obsessed with mortality, in the book 'The Five Gates of Hell' by Ruper Thompson (https://www.bloomsbury.com/uk/five-gates-of-hell-9781408833162/). Thomspon is a wonderful writer, and it's one of my favourite novels in large part due to the setting, a wonderfully macabre yet strangely believable take on the retirement communities and associated industries in the real-world Florida. So, when ‘Mage: The Ascension’ first came out, and I agreed to run a campaign for it with our regular gaming group, it seemed the perfect place to set the game. A locale which blended gothic superstition and ritual with hard-edged commercialism, where guardians of ancient arcane orders competed against not only technology-obsessed futurists, both Human and Garou, but also clans of Vampires steeped in their own traditions of necromancy and the manipulation of mortal society.
+Moon Beach is the name of a fictional US city, dominated by the funeral industry and obsessed with mortality, in the book 'The Five Gates of Hell' by Rupert Thompson (https://www.bloomsbury.com/uk/five-gates-of-hell-9781408833162/). 
 
-My partner and I scoured the pages of Thompson’s novel for every mention of a place or street, every nugget of history or geography, and on a sheet of A3 I hand-drew a map of this new iteration of his imaginary city, adding new streets and locales to flesh out the inevitable gaps but always trying to stay close to the spirit of the original. Elements of Quinsigamond, another fictional city from another immensely talented author, Jack O’connel (https://en.wikipedia.org/wiki/Jack_O'Connell_(author)), made their way in to help flesh out the underworld of my new playground. I chose to place it where Saint Petersburg exists in the real world, inventing an alternate history where that unfortunate place was wiped out by natural disaster, and rebuilt as Moon Beach. 
+Thomspon is a wonderful writer, and it's one of my favourite novels in large part due to the setting, a wonderfully macabre yet strangely believable take on the retirement communities and associated industries in the real-world Florida. So, when ‘Mage: The Ascension’ first came out, and I agreed to run a campaign for it with our regular gaming group, it seemed the perfect place to set the game. A locale which blended gothic superstition and ritual with hard-edged commercialism, where guardians of ancient arcane orders competed against not only technology-obsessed futurists, both Human and Garou, but also clans of Vampires steeped in their own traditions of necromancy and the manipulation of mortal society.
+
+My partner and I scoured the pages of Thompson’s novel for every mention of a place or street, every nugget of history or geography, and on a sheet of A3 I hand-drew a map of this new iteration of his imaginary city, adding new streets and locales to flesh out the inevitable gaps but always trying to stay close to the spirit of the original. Elements of Quinsigamond, another fictional city from another immensely talented author, Jack O’Connell (https://en.wikipedia.org/wiki/Jack_O'Connell_(author)), made their way in to help flesh out the underworld of my new playground. I chose to place it where Saint Petersburg exists in the real world, inventing an alternate history where that unfortunate place was wiped out by natural disaster, and rebuilt as Moon Beach. 
 
 The campaign ran for a few years, as these things do, with a mixed cast of Mages, Werewolves, Ratkin, Corax and even a Revenant having their own (mis)adventures as they clashed or allied with the Euthantos, Technocracy, Glass Walkers, Silver Fangs, Giovanni, Ventrue and Tremere of Moon Beach v.2. 
 
