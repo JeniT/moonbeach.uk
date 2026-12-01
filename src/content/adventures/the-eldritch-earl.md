@@ -1,7 +1,7 @@
 ---
 title: "The Eldritch Earl"
 system: "D&D 5e"
-status: In progress
+status: Available now
 level: "Characters of 3rd–4th level"
 setting: "The Northern Borderlands"
 summary: "A player-driven campaign in a gritty, superstitious feudal borderland, where rival rulers vie for power, and the drowned dead rise from the rivers."
@@ -33,7 +33,8 @@ guide:
     - "Settlements, criminal organisations and faiths to be part of"
     - "The Drowner Curse, and how to travel and camp safely"
     - "Starting equipment, magical and necromantic treasures, and the Black Market"
-store: "DriveThruRPG"   # add buyUrl: https://www.drivethrurpg.com/... once it's on sale
+store: "DriveThruRPG"   # 
+buyUrl: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
 order: 1
 ---
 
