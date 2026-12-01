@@ -27,7 +27,7 @@ const adventures = defineCollection({
   schema: z.object({
     title: z.string(),
     system: z.string(),
-    status: z.enum(['Available', 'In playtest', 'In progress']),
+    status: z.string(), // shown as written, e.g. "In progress" or "Available now"
     summary: z.string(),
     hook: z.array(z.string()).optional(),
     level: z.string().optional(),
