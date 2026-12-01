@@ -21,7 +21,11 @@ const facts = [
   ['Status', d.status],
 ].filter(([, v]) => v) as [string, string][];
 ---
-<Base title={d.title} description={d.summary}>
+<Base
+  title={d.title}
+  description={d.summary}
+  image={d.cover && { src: `/share/adventures/${entry.id}.jpg`, alt: d.cover.alt, width: 1200, height: 630 }}
+>
   {d.cover ? (
     <section class="head">
       <figure class="cover">
