@@ -1,7 +1,7 @@
 ---
 title: "The Eldritch Earl"
 system: "D&D 5e"
-status: Available now
+status: Available
 level: "Characters of 3rd–4th level"
 setting: "The Northern Borderlands"
 summary: "A player-driven campaign in a gritty, superstitious feudal borderland, where rival rulers vie for power, and the drowned dead rise from the rivers."
