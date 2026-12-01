@@ -3,7 +3,7 @@
 # add an adventure to the For the table page.
 title: "Adventure title"
 system: "Shadowrun 6e"
-status: In progress      # Available, In playtest or In progress
+status: In progress      # any wording, e.g. In progress, In playtest, Available now
 players: "4–5 players, 3 sessions"
 summary: "Two or three sentences pitching the adventure."
 # store: "DriveThruRPG"                      # where it will be sold; shows "Coming soon to DriveThruRPG"
