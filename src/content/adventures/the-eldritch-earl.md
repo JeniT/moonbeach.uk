@@ -33,7 +33,7 @@ guide:
     - "Settlements, criminal organisations and faiths to be part of"
     - "The Drowner Curse, and how to travel and camp safely"
     - "Starting equipment, magical and necromantic treasures, and the Black Market"
-store: "DriveThruRPG"   # 
+store: "DriveThruRPG"   
 buyUrl: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
 order: 1
 ---
