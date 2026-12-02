@@ -8,7 +8,7 @@ kind: journal   # reflection (in-depth writing) or journal (a quick note; summar
 featured: true   # optional: lead the blog with this reflection instead of the newest
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
 link: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921      # optional: a link the note is about
-# linkLabel: "Visit the site"
+linkLabel: "Check out the adventure on DriveThruRPG"
 draft: false     # change to false (or delete this line) to publish
 ---
 
