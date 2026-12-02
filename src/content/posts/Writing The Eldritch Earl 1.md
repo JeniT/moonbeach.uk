@@ -2,14 +2,14 @@
 # Files starting with an underscore are ignored. Copy this file, rename it
 # (e.g. pacing-a-campaign.md) and edit it to publish a new note.
 title: "Writing the Eldritch Earl Part 1"
-date: 2026-11-19
+date: 2026-12-02
 summary: "One one-page dungeons and multi-page campaigns"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
 # featured: true   # optional: lead the blog with this reflection instead of the newest
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
 link: # https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
-linkLabel: "Check out the adventure"
-draft: true     # change to false (or delete this line) to publish
+linkLabel: "Check out the adventure on DriveThruRPG"
+# draft: true     # change to false (or delete this line) to publish
 ---
 
 
