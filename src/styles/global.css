@@ -99,6 +99,8 @@ a.action:hover svg, a:hover .action svg { transform: translateX(4px); }
 .prose a { color: var(--rust); }
 .prose blockquote { font-size: 1.375rem; line-height: 1.45; color: var(--rust); padding-inline: 1em; }
 .prose ul, .prose ol { padding-left: 1.25em; }
+.prose img { height: auto; }
+.prose figcaption { margin-top: 0.5em; font-size: 0.9375rem; color: var(--ink-soft); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
