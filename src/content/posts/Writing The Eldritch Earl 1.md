@@ -1,7 +1,7 @@
 ---
 # Files starting with an underscore are ignored. Copy this file, rename it
 # (e.g. pacing-a-campaign.md) and edit it to publish a new note.
-title: "Writing the Eldritch Earl, Part 1"
+title: "Writing 'The Eldritch Earl', Part 1"
 date: 2026-12-02
 summary: "On one-page dungeons and multi-page campaigns"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
