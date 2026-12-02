@@ -7,9 +7,9 @@ summary: "On one-page dungeons and multi-page campaigns"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
 # featured: true   # optional: lead the blog with this reflection instead of the newest
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
-link: # https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
+link: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
 linkLabel: "Check out the adventure on DriveThruRPG"
-# draft: true     # change to false (or delete this line) to publish
+draft: false     # change to false (or delete this line) to publish
 ---
 
 
