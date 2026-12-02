@@ -16,7 +16,7 @@ So, *The Eldritch Earl* is a 100-page document, with over 30 locations ranging f
 
 Spoiler alert: it was hard.
 
-For a while (too long, with hindsight) I fought to maintain this ideal, before eventually admitting to myself that it was a losing battle, and splitting the first location (Cold Claw Valley, with the landmarks of the necromancer Morchian’s tower and the icy tomb of her vampire paramour) into three pages: one for the valley itself, with bespoke encounter table, then one each for the two main sites. From then on, life became easier, in some ways at least – it also meant I was free to be more expansive. 
+For a while (too long, with hindsight) I fought to maintain this ideal, before eventually admitting to myself that it was a losing battle, and splitting the first location to be written (Cold Claw Valley, with the landmarks of the necromancer Morchian’s tower and the icy tomb of her vampire lover Cold Sara) into three pages: one for the valley itself, with bespoke encounter table, then one each for the two main sites. From then on, life became easier, in some ways at least – it also meant I was free to be more expansive. 
 
 
 <figure>
@@ -47,3 +47,4 @@ The second reason for each location expanding beyond a single page was precisely
 
  It’s been fascinating to write differently than I would normally, to be more terse in my room keys, more economical in defining NPCs and establishing side quests. Often a simple couple of lines about what an NPC in town might want would turn into a whole new one-page location (the shipwreck and fishing Ettercaps of Lorne Isle were just one example), but that’s on me for wanting to indulge myself, for thinking “just one more map won’t hurt, right?” Eventually I had to call a halt, and I hope the end result is deep and comprehensive enough to be satisfying as is. 
 
+Morchian's Rest also evolved from a static 'dungeon' to be raided into a more complex location, but that's a whole other topic. 
