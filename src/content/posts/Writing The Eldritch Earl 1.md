@@ -1,6 +1,4 @@
 ---
-# Files starting with an underscore are ignored. Copy this file, rename it
-# (e.g. pacing-a-campaign.md) and edit it to publish a new note.
 title: "Writing 'The Eldritch Earl', Part 1"
 date: 2026-12-02
 summary: "On one-page dungeons and multi-page campaigns"
@@ -9,12 +7,12 @@ kind: reflection   # reflection (in-depth writing) or journal (a quick note; sum
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
 link: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
 linkLabel: "Check out the adventure on DriveThruRPG"
-draft: true     # change to false (or delete this line) to publish
+draft: false     # change to false (or delete this line) to publish
 ---
 
 
 ## One-page dungeons are great in theory...
-Actually, *The Eldritch Earl* is a 100-page document, with over 30 locations ranging from lost tombs and monster lairs to border towns, clifftop fortresses, and Fey courts, taking in roadside inns and watchtowers en route. Originally the idea was that every location would take up a single page, an idea very much inspired by *The Fall of Whitecliff* from Coldlight Press (https://www.drivethrurpg.com/en/product/210944/the-fall-of-whitecliff), which I’ve been running now for a group of friends since 2020. Check out the preview of that adventure, and you’ll see in ‘Bandits of Fir Hollow’ how a ridiculous amount of information is crammed into just one page: a village with key figures, plot points, and rumours; then maps for a valley and two towers, random encounters, more key NPCs with distinct motivations, and ½ dozen stat blocks. Over time I’ve expanded on this for my group as they’ve revisited the locations and the consequences of their actions have cascaded through the place, but the core was enough for multiple sessions of intrigue, conversations, and mayhem. How hard could it be to do the same thing myself when I sat down to write my own campaign?
+So, *The Eldritch Earl* is a 100-page document, with over 30 locations ranging from lost tombs and monster lairs to border towns, clifftop fortresses, and Fey courts, taking in roadside inns and watchtowers en route. Originally the idea was that every location would take up a single page, an idea very much inspired by *The Fall of Whitecliff* from Coldlight Press (https://www.drivethrurpg.com/en/product/210944/the-fall-of-whitecliff), which I’ve been running now for a group of friends since 2020. Check out the preview of that adventure, and you’ll see in ‘Bandits of Fir Hollow’ how a ridiculous amount of information is crammed into just one page: a village with key figures, plot points, and rumours; then maps for a valley and two towers, random encounters, more key NPCs with distinct motivations, and ½ dozen stat blocks. Over time I’ve expanded on this for my group as they’ve revisited the locations and the consequences of their actions have cascaded through the place, but the core was enough for multiple sessions of intrigue, conversations, and mayhem. How hard could it be to do the same thing myself when I sat down to write my own campaign?
 
 Spoiler alert: it was hard.
 
