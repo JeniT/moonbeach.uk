@@ -3,7 +3,7 @@
 # (e.g. pacing-a-campaign.md) and edit it to publish a new note.
 title: "Writing the Eldritch Earl Part 1"
 date: 2026-12-02
-summary: "One one-page dungeons and multi-page campaigns"
+summary: "On one-page dungeons and multi-page campaigns"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
 # featured: true   # optional: lead the blog with this reflection instead of the newest
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
@@ -14,9 +14,6 @@ linkLabel: "Check out the adventure on DriveThruRPG"
 
 
 ## One-page dungeons are great in theory...
-
-Paragraphs, *italics*, **bold**, [links](https://example.com) and lists all work.
-
 Actually, *The Eldritch Earl* is a 100-page document, with over 30 locations ranging from lost tombs and monster lairs to border towns, clifftop fortresses, and Fey courts, taking in roadside inns and watchtowers en route. Originally the idea was that every location would take up a single page, an idea very much inspired by *The Fall of Whitecliff* from Coldlight Press (https://www.drivethrurpg.com/en/product/210944/the-fall-of-whitecliff), which I’ve been running now for a group of friends since 2020. Check out the preview of that adventure, and you’ll see in ‘Bandits of Fir Hollow’ how a ridiculous amount of information is crammed into just one page: a village with key figures, plot points, and rumours; then maps for a valley and two towers, random encounters, more key NPCs with distinct motivations, and ½ dozen stat blocks. Over time I’ve expanded on this for my group as they’ve revisited the locations and the consequences of their actions have cascaded through the place, but the core was enough for multiple sessions of intrigue, conversations, and mayhem. How hard could it be to do the same thing myself when I sat down to write my own campaign?
 
 Spoiler alert: it was hard.
@@ -27,7 +24,6 @@ For a while (too long, with hindsight) I fought to maintain this ideal, before e
 
 
 ## ...but in practice
-
 So, why was sticking to one page per location so hard for me? There are I think two main reasons.
 
 The first is my natural tendency to use more words. I love writing evocative descriptions of fantastical places and beasts, and expounding on how NPCs look and their evil schemes for world domination. Atmospheric descriptions are easy to do with lots of words, much harder to do economically. I’ve written adventure content for my groups before, using The Homebrewery (https://www.naturalcrit.com/) for that authentic WOTC look, and it’s easy to spool out the paragraphs and columns and pages. My collection of ‘Pathfinder’ Adventure Paths is unhealthily large, and those guys must have been paid by the word. As for stat blocks for the creatures… 
