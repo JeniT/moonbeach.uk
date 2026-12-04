@@ -4,14 +4,14 @@ date: 2026-12-04
 summary: "On going from CRPG to TTRPG"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
 # featured: true   # optional: lead the blog with this reflection instead of the newest
-tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
+tags: [tabletop, video-games]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
 link: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate_id=36921
 linkLabel: "Check out the adventure on DriveThruRPG"
 draft: false     # change to false (or delete this line) to publish
 ---
 
 ## From CRPG to TTRPG
-‘The Eldritch Earl’ began life as a module for Bioware’s *Neverwinter Nights*, which despite some stiff competition (primarily *Divinity 2* and *Cyberpunk 2077*) is still probably the game I have spent most time with, thanks to clocking up substantial time not only playing it but also playing around in the toolset too. 
+‘The Eldritch Earl’ began life as a module for Bioware’s *Neverwinter Nights*, which despite some stiff competition (primarily from *Divinity 2* and *Cyberpunk 2077*) is still probably the game I have spent most time with, thanks to clocking up substantial time not only playing it but also playing around in the toolset too. 
 
 *Neverwinter* shipped with the Aurora toolset, which had been used to build the adventure, and so felt incredibly powerful. It was simple to build new levels that looked just as good as the original ones, and fill them with customized monsters. Writing actual fully functioning adventures was something very different, of course, but my kids just wanted to put one of every colour dragon in a map. Other talented individuals did some amazing things with the toolset however – including one where you got to fly around AS A DRAGON fire-balling enemy ships – and a healthy community sprang up around this, prolonging the lifespan of the game for decades. Part of this ecosystem was the Community Expansion Pack (which you can check out on [Steam]( https://steamcommunity.com/sharedfiles/filedetails/?id=2670483287) now the old Neverwinter Vault is offline), a massive collection of fan-built content, including new character customisation options, monsters, objects, tilesets and much more. Then came rideable horses, and of course my kids wanted an adventure that allowed them to gallop around on very many different steeds, so of course I built one. 
 
@@ -35,7 +35,7 @@ Needless to say, I massively underestimated the amount of time this would take. 
 </figure>
 
 
- This was probably the biggest single change in going from CRPG to TTRPG. When Neverwinter came out, it was quick and easy to emulate the  ‘orcs in a hole’ model of adventure-writing: here’s a series of rooms, populated by static enemies, waiting for your party of adventurers to kick in each door one at a time, kill whoever was inside, and take their stuff. Sure, not even the original Bioware campaigns were that simple all the time, and over time other modules definitely became more sophisticated, but the truism remained. This is the strength and weakness of CRPGs: they are really good at delivering satisfying combat (and tracking lots of numbers) and much less so a modelling all the weird other things players will try to get up to. Since 2002 things have changed, of course, with games like *Divinity 2* and *Baldur’s Gate 3* going a long way to supporting more varied play, but the core of each game and each encounter is still combat. 
+ This was probably the biggest single change in going from CRPG to TTRPG. When Neverwinter came out, it was quick and easy to emulate the  ‘orcs in a hole’ model of adventure-writing: here’s a series of rooms, populated by static enemies, waiting for your party of adventurers to kick in each door one at a time, kill whoever was inside, and take their stuff. Sure, not even the original Bioware campaigns were that simple all the time, and over time other modules definitely became more sophisticated, but the truism remained. This is the strength and weakness of CRPGs: they are really good at delivering satisfying combat (and tracking lots of numbers) and much less so a modelling all the weird other things players will try to get up to. Since 2002 things have changed, of course, with games like *Divinity 2* and *Baldur’s Gate 3* going a long way to supporting more varied play, but the core of each game and each encounter is still combat. (It'll be very interesting to see what the [next Divinity](https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear) will end up offering). 
 
 With ‘The Eldritch Earl’ I didn’t want to write a simple series of hack-and-slash raids. The fight scenes are always fun, sure, but TTRPGs can be so much more than that. This led to the biggest fundamental change in the new adventure. 
 
