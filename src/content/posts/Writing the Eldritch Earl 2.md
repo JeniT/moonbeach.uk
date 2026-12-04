@@ -1,7 +1,7 @@
 ---
 title: "Writing 'The Eldritch Earl', Part 1"
-date: 2026-12-02
-summary: "On one-page dungeons and multi-page campaigns"
+date: 2026-12-04
+summary: "On going from CRPG to TTRPG"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
 # featured: true   # optional: lead the blog with this reflection instead of the newest
 tags: [tabletop]   # video-games and/or tabletop put the post on those pages too; any other tag gets its own page
