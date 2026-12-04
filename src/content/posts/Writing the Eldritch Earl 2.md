@@ -1,5 +1,5 @@
 ---
-title: "Writing 'The Eldritch Earl', Part 1"
+title: "Writing 'The Eldritch Earl', Part 2"
 date: 2026-12-04
 summary: "On going from CRPG to TTRPG"
 kind: reflection   # reflection (in-depth writing) or journal (a quick note; summary optional)
@@ -9,8 +9,6 @@ link: https://www.drivethrurpg.com/en/product/601166/The-Eldritch-Earl?affiliate
 linkLabel: "Check out the adventure on DriveThruRPG"
 draft: false     # change to false (or delete this line) to publish
 ---
-
-
 
 ## From CRPG to TTRPG
 ‘The Eldritch Earl’ began life as a module for Bioware’s *Neverwinter Nights*, which despite some stiff competition (primarily *Divinity 2* and *Cyberpunk 2077*) is still probably the game I have spent most time with, thanks to clocking up substantial time not only playing it but also playing around in the toolset too. 
