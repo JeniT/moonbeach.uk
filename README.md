@@ -42,6 +42,10 @@ The site is published to **https://moonbeach.uk** by GitHub Pages from a public 
    Leave any MX (email) records alone.
 5. Once GitHub shows the DNS check as passed (minutes to a few hours), tick **Enforce HTTPS**.
 
+## Visitor numbers
+
+Visits are counted by Cloudflare Web Analytics, which uses no cookies and keeps nothing personal, so the site needs no consent banner. See the figures at dash.cloudflare.com → Web Analytics. The token is `analyticsToken` in `src/layouts/Base.astro`; leave it empty to turn counting off. Only the published site counts visits, not `npm run dev`.
+
 ## Artwork
 
 The header artwork is Piranesi's *The Drawbridge* (c.1750, public domain), re-printed in the site's four inks (originally by `.impeccable/reference/art/inks.py`; `npm run ink` in `scripts/ink.mjs` does the same without Python). Sources and licence notes are in `.impeccable/reference/art/SOURCES.md`.

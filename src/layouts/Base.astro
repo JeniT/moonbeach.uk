@@ -26,6 +26,13 @@ const nav: { href: string; label: string }[] = [
   { href: '/about/', label: 'About' },
 ];
 const year = new Date().getFullYear();
+
+// Cloudflare Web Analytics: counts visits without cookies. The token comes from
+// Cloudflare (Web Analytics → the site → Manage site → JS snippet). It isn't secret:
+// it ends up in every page. Leave it empty to turn counting off.
+const analyticsToken = '88c6a6abc9a04267819a701eb22b2e50';
+// Only the published site counts visits, not previews on Bill's own computer.
+const countVisits = import.meta.env.PROD && analyticsToken !== '';
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -46,6 +53,9 @@ const year = new Date().getFullYear();
     <meta property="og:image:height" content={String(image.height)} />
     <meta property="og:image:alt" content={image.alt} />
     <meta name="twitter:card" content="summary_large_image" />
+    {countVisits && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: analyticsToken })}></script>
+    )}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
