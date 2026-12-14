@@ -11,7 +11,7 @@ draft: false     # change to false (or delete this line) to publish
 ---
 
 ## Who doesn’t love a good map?
-As a kid, I spent hours poring over Tolkien’s  wonderful maps in 'The Hobbit' and the 'Lord of the Rings', tracking the course of the journeys taken by Bilbo and then Frodo and their companions, and wondering about all those areas at the edges where (in those books at least) no-one ever went. Since then of course, it’s become a required feature of any self-respecting fantasy trilogy, and with the rise of tabletops there has been an explosion of battlemaps available online, some with an incredible level of detail and finesse. 
+As a kid, I spent hours poring over Tolkien’s  wonderful maps in 'The Hobbit' and the 'Lord of the Rings', tracking the course of the journeys taken by Bilbo and then Frodo and their companions, and wondering about all those areas at the edges where (in those books at least) no-one ever went. Then there was the double-page spread of Le Guin's 'Earthsea' archipelago, with all those so-plausible names for tiny rugged coastlines. Since then of course, it’s become a required feature of any self-respecting fantasy trilogy, and with the rise of tabletops there has been an explosion of battlemaps available online, some with an incredible level of detail and finesse. 
 
 So why then with 'The Eldrich Earl' did I go with relatively plain black-and-white line maps? 
 
